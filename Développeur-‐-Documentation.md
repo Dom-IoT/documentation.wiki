@@ -6,7 +6,7 @@
 - Utilisation du template Dom-IoT/ha_addon
 
 ### Interfaçage avec l'addon _core_
-L'addon **core** est la pièce maîtresse de DomIoT. Il expose un endpoint accessible par tous les autres addons de l'instance pour vérifier le rôle spécifique d'un utilisateur qui accède à l'interface ingress d'un addon. 
+L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres add-ons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
 
 ```
 GET /api/users/{username}
