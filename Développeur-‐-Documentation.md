@@ -1,6 +1,6 @@
 ## Installer
 ## Contribution à un addon
-- Chaque add-on étant implémenter de manière différent il faut aller voir la doc dans les wikis de chaque repository contenant l'addon
+- Chaque add-on étant implémenté différemment, il faudra consulter la documentation disponible dans le wiki du dépôt GitHub associé à chaque add-on.
 
 ## Création d'un addon
 - Utilisation du template Dom-IoT/ha_addon
