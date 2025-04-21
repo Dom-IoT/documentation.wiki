@@ -15,3 +15,8 @@ https://github.com/Dom-IoT/addons
 ```
 
 Une fois ajouté, fermez la pop-up et rechargez la page. L'ensemble des dépôts de DomIoT devrait être visible.
+
+## Installation de l'addon _core_
+Rendez vous dans le `Add-on store` puis installez l'addon `DomIoT - Core`. Une fois installé, cliquez sur `Show in sidebar` puis enfin sur `start`. Cela devrait démarrer l'addon. Une fois l'addon démarré, assurez-vous qu'un nouvel élément a été ajouté à la barre latérale (cf. illustration ci-dessous).
+
+![image](https://github.com/user-attachments/assets/868c3d26-9d1a-410f-8c4a-7a02ebcd6e42)
