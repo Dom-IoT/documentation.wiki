@@ -7,7 +7,7 @@ Sur votre instance Home Assistant, rendez-vous dans `Settings` puis `Add-ons` co
 
 ![image](https://github.com/user-attachments/assets/38e85809-48d8-4c2f-b9ca-ab27316fc96b)
 
-Cliquez ensuite dans le bouton bleu `Add-on store` en bas à droite de l'interface. Dans le coin en haut à droite, cliquez sur les droits points verticaux et ensuite `Repositories`. Cela devrait ouvrir une fenêtre permettant de renseigner l'url d'un dépôt.
+Cliquez ensuite dans le bouton bleu `Add-on store` en bas à droite de l'interface. Dans le coin en haut à droite, cliquez sur les droits points verticaux et ensuite `Repositories`. Cela devrait ouvrir une pop-up permettant de renseigner l'url d'un dépôt.
 
 Ajoutez donc le dépôt suivant :
 ```
