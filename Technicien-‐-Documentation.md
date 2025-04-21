@@ -1,3 +1,7 @@
+## Installation de Home Assistant
+- Suivre la documentation officielle
+- Décrire l'infrastructure que nous avions construite (cf repository stack)
+
 ## Installation du dépôt DomIoT 
 > On suppose que le compte utilisateur a un compte avec les droits d'administration Home Assistant
 
