@@ -1,1 +1,39 @@
-todo
+## Installer
+## Contribution à un addon
+- Chaque add-on étant implémenter de manière différent il faut aller voir la doc dans les wikis de chaque repository contenant l'addon
+
+## Création d'un addon
+- Utilisation du template Dom-IoT/ha_addon
+
+### Interfaçage avec l'addon _core_
+L'addon **core** est la pièce maîtresse de DomIoT. Il expose un endpoint accessible par tous les autres addons de l'instance pour vérifier le rôle spécifique d'un utilisateur qui accède à l'interface ingress d'un addon. 
+
+```
+GET /api/users/{username}
+```
+
+Il retourne alors une structure du type :
+
+```
+TODO
+```
+
+Les addons de Home Assistant fonctionnant de manière sous-jacente avec des containers dockers, nous devons connaître le nom de domaine pour pouvoir nous adresser à l'addon core. Chaque addon de l'écosystème DomIoT devra alors proposer comme option configurable par l'utilisateur, le nom de domaine de l'addon core.
+
+
+> Expliquer comment trouver ce nom de domaine
+
+Quand un addon est accédé depuis l'ingress du superviseur, l'utilisateur est authentifié par le superviseur grâce à son token de session. Le superviseur joue le rôle de proxy entre l'utilisateur et l'addon et ajoute quelques headers HTTP à chaque requête faite identifiant l'utilisateur :
+
+|       **Header name**        |               **Description**               |
+|:----------------------------:|:-------------------------------------------:|
+| `X-Remote-User-Id`           | ID of the authenticated Home Assistant user |
+| `X-Remote-User-Name`         | The username of the authenticated user      |
+| `X-Remote-User-Display-Name` | The display name of the authenticated user  |
+
+Il convient donc que chaque addon développé nécessitant d'afficher une vue pour chaque rôle DomIoT, récupère à chaque requête ces headers HTTP (ou à minima le header `X-Remote-User-Name` et envoi à l'addon core une requête API pour connaître le rôle DomIoT de l'utilisateur.
+
+L'addon core possède également une interface qui récupère et synchronise dans une base de données l'ensemble des utilisateurs de Home Assistant et permettant d'affecter à chacun un rôle DomIoT. 
+
+## Mettre à jour le repository des addons
+- todo
