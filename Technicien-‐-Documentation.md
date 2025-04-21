@@ -20,3 +20,12 @@ Une fois ajouté, fermez la pop-up et rechargez la page. L'ensemble des dépôts
 Rendez vous dans le `Add-on store` puis installez l'addon `DomIoT - Core`. Une fois installé, cliquez sur `Show in sidebar` puis enfin sur `start`. Cela devrait démarrer l'addon. Une fois l'addon démarré, assurez-vous qu'un nouvel élément a été ajouté à la barre latérale (cf. illustration ci-dessous).
 
 ![image](https://github.com/user-attachments/assets/868c3d26-9d1a-410f-8c4a-7a02ebcd6e42)
+
+## Installation des addons
+- Copiez le hostname de l'addon core
+- Renseignez le dans la configuration de chaque addon que vous installez.
+
+## Création des utilisateurs
+- Créez un utilisateur pour l'aidé
+- Créez un utilisateur pour vous n'étant pas le compte propriétaire de la machine pouvant se connecter à distance.
+- Crééz un utilisateur pour chaque aidant en contact avec la machine
