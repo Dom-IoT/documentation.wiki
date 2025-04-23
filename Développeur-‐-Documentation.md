@@ -28,6 +28,8 @@ Profitez-en pour modifier les champs suivants :
 * `description` : la description de votre addon
 * `panel_title` : le nom d'affichage dans la barre de navigation latérale
 
+### Ajouter à l'addon à l'addon repository
+- Todo
 
 
 ### Interfaçage avec l'addon _core_
