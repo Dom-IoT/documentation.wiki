@@ -20,8 +20,9 @@ Il retourne alors une structure du type :
 
 Les addons de Home Assistant fonctionnant de manière sous-jacente avec des containers dockers, nous devons connaître le nom de domaine pour pouvoir nous adresser à l'addon core. Chaque addon de l'écosystème DomIoT devra alors proposer comme option configurable par l'utilisateur, le nom de domaine de l'addon core.
 
+Le nom de domaine est accessible en se rendant sur la page de l'addon core (voir capture d'écran).
 
-> Expliquer comment trouver ce nom de domaine
+![Screenshot 2025-04-23 at 11-19-16 Home Assistant](https://github.com/user-attachments/assets/ab311a70-fd30-426c-b4ea-e6d9d7af3eee)
 
 Quand un addon est accédé depuis l'ingress du superviseur, l'utilisateur est authentifié par le superviseur grâce à son token de session. Le superviseur joue le rôle de proxy entre l'utilisateur et l'addon et ajoute quelques headers HTTP à chaque requête faite identifiant l'utilisateur :
 
