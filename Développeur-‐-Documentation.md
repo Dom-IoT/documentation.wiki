@@ -1,4 +1,4 @@
-## Installer
+## Installer Home Assistant
 ## Contribution à un addon
 - Chaque add-on étant implémenté différemment, il faudra consulter la documentation disponible dans le wiki du dépôt GitHub associé à chaque add-on.
 
