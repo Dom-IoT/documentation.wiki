@@ -3,7 +3,7 @@
 - Décrire l'infrastructure que nous avions construite (cf repository stack)
 
 ## Installation du dépôt DomIoT 
-> On suppose que le compte utilisateur a un compte avec les droits d'administration Home Assistant
+> On suppose que le compte utilisé par le technicien est un compte avec les droits d'administration Home Assistant
 
 Nous allons installer un dépôt DomIoT qui permet de répertorier dans le magasin d'addons l'ensemble des addons associés au projet DomIoT et faciliter leur installation.
 
