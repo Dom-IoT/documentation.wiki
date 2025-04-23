@@ -59,7 +59,7 @@ Quand un addon est accédé depuis l'ingress du superviseur, l'utilisateur est a
 | `X-Remote-User-Name`         | The username of the authenticated user      |
 | `X-Remote-User-Display-Name` | The display name of the authenticated user  |
 
-Il convient donc que chaque addon développé nécessitant d'afficher une vue pour chaque rôle DomIoT, récupère à chaque requête ces headers HTTP (ou à minima le header `X-Remote-User-Name` et envoi à l'addon core une requête API pour connaître le rôle DomIoT de l'utilisateur.
+Il convient donc que chaque addon développé nécessitant d'afficher une vue pour chaque rôle DomIoT, récupère à chaque requête ces headers HTTP (ou à minima le header `X-Remote-User-Name` et envoie à l'addon core une requête API pour connaître le rôle DomIoT de l'utilisateur.
 
 L'addon core possède également une interface qui récupère et synchronise dans une base de données l'ensemble des utilisateurs de Home Assistant et permettant d'affecter à chacun un rôle DomIoT. 
 
