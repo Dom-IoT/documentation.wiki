@@ -3,7 +3,7 @@
 - Chaque add-on étant implémenté différemment, il faudra consulter la documentation disponible dans le wiki du dépôt GitHub associé à chaque add-on.
 
 ## Création d'un addon
-## Utilisation du template
+### Utilisation du template
 Nous avons créé un [template](https://github.com/Dom-IoT/ha_addon) permettant d'accélerer la création d'un nouvel addon de l'écosystème DomIoT. Pour ce faire cliquez sur le bouton `Use this template` puis `Create a new repository`.
 
 ![image](https://github.com/user-attachments/assets/d7999377-1f08-4ae1-bdfc-dd2ef96b8b30)
