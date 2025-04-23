@@ -14,8 +14,8 @@ GET /api/users/{username}
 
 Il retourne alors une structure du type :
 
-```
-TODO
+```json
+{"username": "admin", "name": "Admin", "is_owner": true, "is_active": false, "local_only": false, "groups-ids": null, "domiot_role": "zero"}
 ```
 
 Les addons de Home Assistant fonctionnant de manière sous-jacente avec des containers dockers, nous devons connaître le nom de domaine pour pouvoir nous adresser à l'addon core. Chaque addon de l'écosystème DomIoT devra alors proposer comme option configurable par l'utilisateur, le nom de domaine de l'addon core.
@@ -36,4 +36,32 @@ Il convient donc que chaque addon développé nécessitant d'afficher une vue po
 L'addon core possède également une interface qui récupère et synchronise dans une base de données l'ensemble des utilisateurs de Home Assistant et permettant d'affecter à chacun un rôle DomIoT. 
 
 ## Mettre à jour le repository des addons
-- todo
+Mettre à jour les extensions disponibles via Home Assistant se fait directement depuis le [repository](https://github.com/Dom-IoT/addons). Ce repository utilise une fonctionnalité avancée de Git appelée `submodules` (ou sous-modules), qui permet d'inclure d'autres dépôts Git à l'intérieur d’un projet principal.
+
+Si vous ne l'avez pas encore fait, clonez le dépôt sur votre machine avec la commande suivante :
+
+```sh
+git clone git@github.com:Dom-IoT/addons.git repository
+```
+Une fois le clonage réalisé, accédez au dossier
+
+```sh
+cd repository
+```
+
+Pour récupérer les dernières modifications pour chaque addon, vous pouvez lancer la commande suivante :
+
+```sh
+git submodule update --remote --merge
+```
+
+Enregistrez les mises à jour :
+```sh
+git commit -am "Mise à jour des addons"
+```
+
+Enfin, envoyez les modifications sur GitHub :
+
+```sh
+git push
+```
