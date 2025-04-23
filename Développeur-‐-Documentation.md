@@ -3,10 +3,38 @@
 - Chaque add-on étant implémenté différemment, il faudra consulter la documentation disponible dans le wiki du dépôt GitHub associé à chaque add-on.
 
 ## Création d'un addon
+## Utilisation du template
+Nous avons créé un [template](https://github.com/Dom-IoT/ha_addon) permettant d'accélerer la création d'un nouvel addon de l'écosystème DomIoT. Pour ce faire cliquez sur le bouton `Use this template` puis `Create a new repository`.
+
+![image](https://github.com/user-attachments/assets/d7999377-1f08-4ae1-bdfc-dd2ef96b8b30)
+
+Changez le propriétaire `Owner` du nouveau dépôt que vous êtes en train de créer et choisissez `DomIoT` pour intégrer cet addon à l'organisation GitHub. Le nom du dépôt devra suivre la convention suivante :
+
+```
+ha_<addon_name>
+```
+
+Clonez le dépôt alors créé sur votre machine et renommer le dossier `example_addon` en suivant le format suivant : 
+
+```
+domiot_<addon_name>
+```
+
+Modifiez dans le fichier `Makefile` la valeur de la variable `ADDON_NAME` avec <addon_name> et faites de même dans le fichier `config.yml` en modifiant la valeur du `slug` avec `domiot_<addon_name>`. 
+
+Profitez-en pour modifier les champs suivants :
+
+* `name` : le nom d'affichage de votre addon dans l'addon store
+* `description` : la description de votre addon
+* `panel_title` : le nom d'affichage dans la barre de navigation latérale
+
+
+
+
 - Utilisation du template Dom-IoT/ha_addon
 
 ### Interfaçage avec l'addon _core_
-L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres add-ons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
+L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres addons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
 
 ```
 GET /api/users/{username}
