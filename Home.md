@@ -3,7 +3,7 @@ Ce dépôt contient l'ensemble les documentations d'installation, d'utilisation 
 # Développeurs
 * [Installation d'Home Assistant](Installation-d'une-instance-d'Home-Assistant-pour-le-développement)
 * [Environnement de développement](Environnement-de-développement)
-* [Développement d'un add-on]()
+* [Développement d'un add-on](Développement-d'un-add‐on)
 
 # Techniciens
 * [Installation DomIoT]()
