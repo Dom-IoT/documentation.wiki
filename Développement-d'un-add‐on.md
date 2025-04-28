@@ -53,6 +53,11 @@ Pour cela, il faudra rajouter les lignes suivantes au `.gitmodules` :
 > [!WARNING] 
 > Il faut par contre que le dépôt git contenant votre addon contienne une branche `develop`
 
+## Utilisation d'une base de données
+Si vous prévoyez d'utiliser une base de données pour votre addon, il convient de la placer dans le dossier `/data` du container. Ce dossier contient en autre les paramètres de votre addon (comme le nom de domaine associé à l'addon core par exemple (cf partie suivante)). Son contenu est sauvegardé automatiquement à chaque mise à jour d'Home Assistant et de l'addon en question, et est destiné au stockage persistent de données (donc une base de données a sa place dans ce dossier).
+
+Voir https://developers.home-assistant.io/docs/add-ons/configuration/#add-on-script 
+
 ## Interfaçage avec l'addon _core_
 L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres addons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
 
