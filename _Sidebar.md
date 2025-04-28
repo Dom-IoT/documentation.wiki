@@ -1,7 +1,7 @@
 # Développeurs
 * [Installation d'Home Assistant](Installation-d'une-instance-d'Home-Assistant-pour-le-développement)
 * [Environnement de développement](Environnement-de-développement)
-* [Développement d'un add-on]()
+* [Développement d'un add-on](Développement-d'un-add‐on)
 * [Gérer le repository des add-ons]()
 
 # Techniciens
