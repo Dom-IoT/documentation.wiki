@@ -1,9 +1,9 @@
 
-## Contribution à un addon
+# Contribution à un addon
 - Chaque add-on étant implémenté différemment, il faudra consulter la documentation disponible dans le wiki du dépôt GitHub associé à chaque add-on.
 
-## Création d'un addon
-### Utilisation du template
+# Création d'un addon
+## Utilisation du template
 Nous avons créé un [template](https://github.com/Dom-IoT/ha_addon) permettant d'accélerer la création d'un nouvel addon de l'écosystème DomIoT. Pour ce faire cliquez sur le bouton `Use this template` puis `Create a new repository`.
 
 ![image](https://github.com/user-attachments/assets/d7999377-1f08-4ae1-bdfc-dd2ef96b8b30)
@@ -28,11 +28,11 @@ Profitez-en pour modifier les champs suivants :
 * `description` : la description de votre addon
 * `panel_title` : le nom d'affichage dans la barre de navigation latérale
 
-### Ajouter à l'addon à l'addon repository
+## Ajouter à l'addon à l'addon repository
 - Todo
 
 
-### Interfaçage avec l'addon _core_
+## Interfaçage avec l'addon _core_
 L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres addons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
 
 ```
