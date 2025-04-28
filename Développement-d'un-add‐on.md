@@ -29,8 +29,29 @@ Profitez-en pour modifier les champs suivants :
 * `panel_title` : le nom d'affichage dans la barre de navigation latérale
 
 ## Ajouter à l'addon à l'addon repository
-- Todo
+Pour ajouter votre addon à l'addon repository, il faut utiliser la fonctionnalité de git, les submodules. Pour cela, vous devez modifier le .gitmodules et ajouter comme pour les autres addons les lignes suivantes : 
 
+```
+[submodule "ha_<nom de votre addon>"]
+	path = ha_<nom de votre addon>
+	url = https://github.com/Dom-IoT/ha_<nom de votre addon>
+```
+
+> [!NOTE] 
+> A noter que le repository contient une branche `next` qui permet de tester les branches `develop` de chaque add-ons directement dans
+> Home Assistant (cf. https://developers.home-assistant.io/docs/add-ons/presentation#offering-stable-and-canary-version). 
+
+Pour cela, il faudra rajouter les lignes suivantes au `.gitmodules` :
+
+```
+[submodule "ha_<nom de votre addon>"]
+	path = ha_<nom de votre addon>
+	url = https://github.com/Dom-IoT/ha_<nom de votre addon>
+        branch = develop
+```
+
+> [!WARNING] 
+> Il faut par contre que le dépôt git contenant votre addon contienne une branche `develop`
 
 ## Interfaçage avec l'addon _core_
 L’add-on **Core** est l’élément central de l’architecture DomIoT. Il expose un endpoint que les autres addons de l’instance peuvent appeler pour vérifier le rôle attribué à un utilisateur accédant à l’interface ingress d’un add-on.
