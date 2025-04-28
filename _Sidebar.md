@@ -1,6 +1,6 @@
 # Développeurs
-* [Installation d'Home Assistant pour le développement]()
-* [Environnement de développement avec Ansible](Environnement-de-développement)
+* [Installation d'Home Assistant]()
+* [Environnement de développement](Environnement-de-développement)
 * [Développement d'un add-on]()
 
 # Techniciens
