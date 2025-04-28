@@ -119,8 +119,8 @@ ssh root@localhost -p 2222
 
 Si tous fonctionne correctement (on croise les doigts), vous devriez être connecté en SSH ! Pour le reste du tutoriel, je vous conseille d'utiliser SSH plutôt l'interface de la machine virtuelle. Cela vous permettra notamment de faire des copier-coller des commandes.
 
-#### Installer Home Assistant Supervised
-##### Installation des dépendances
+### Installer Home Assistant Supervised
+#### Installation des dépendances
 ```sh
 apt install \
   apparmor \
@@ -192,10 +192,10 @@ Pendant ce temps, on va ajouter le port de Home Assistant :
 |:--------:|:------------:|:-----------:|:-------------:|:------------:|:--------------:|
 |    ha    |      TCP     |             |      8123     |              |      8123      |
 
-#### Félicitation :tada: 
+### Félicitation :tada: 
 L'installation est normalement terminée. Home Assistant est disponible sur l'url [http://localhost:8123](http://localhost:8123) en NAT.
 
-#### Sources
+### Sources
 * [Site de VirtualBox](https://www.virtualbox.org/)
 * [Tutoriel d'intallation d'Home Assistant](https://www.home-assistant.io/installation/linux)
 * [Site de Debian](https://www.debian.org/index.fr.html)
