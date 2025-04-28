@@ -1,4 +1,4 @@
-Les documentations d'utilisation de chacun des plugins se trouvent dans les wiki respectifs de chaque plugin.
+Les documentations d'utilisation de chacun des add-ons se trouvent dans les wiki respectifs de chaque plugin.
 
 | **Nom de l'addon** |        **Lien vers sa documentation**       |
 |:------------------:|:-------------------------------------------:|
