@@ -1,7 +1,14 @@
 Ce dépôt contient l'ensemble les documentations d'installation, d'utilisation et de développement pour DomIoT. 
 
-- [[Documentation Développeur|https://github.com/Dom-IoT/documentation/wiki/D%C3%A9veloppeur-%E2%80%90-Documentation]]
-- [[Documentation Technicien|https://github.com/Dom-IoT/documentation/wiki/Technicien-%E2%80%90-Documentation]]
-- [[Documentation Utilisateur|https://github.com/Dom-IoT/documentation/wiki/Utilisateur-%E2%80%90-Documentation]]
+# Développeurs
+* [Installation d'Home Assistant]()
+* [Environnement de développement](Environnement-de-développement)
+* [Développement d'un add-on]()
 
+# Techniciens
+* [Installation DomIoT]()
+* [Installation d'un add-on]()
+
+# Utilisateurs
+* [Utilisation des add-ons]()
 
