@@ -1,7 +1,7 @@
 Ce tutoriel explique comment mettre en place votre environnement de développement pour pouvoir concevoir votre application avec du "hot reload".
 
 # Prérequis
-* Avoir réalisé le [Tutoriel 1]()
+* Avoir réalisé le [Tutoriel 1](Installation-d'une-instance-d'Home-Assistant-pour-le-développement)
 * Avoir SSH de configuré
 * Avoir Git de configuré avec son terminal
 
